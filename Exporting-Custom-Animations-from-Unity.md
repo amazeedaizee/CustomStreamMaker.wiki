@@ -54,7 +54,7 @@ You can now mark any asset as an Addressable through the upper-left corner in it
 
 ### Mark The Address
 
-For any clips you have, your Animation Clip's Address should be "<clip_name>.anim". The ".anim" extension is important, as the game can only load clips with that extension.
+For any clips you have, your Animation Clip's Address should be "(clip_name).anim". The ".anim" extension is important, as the game can only load clips with that extension.
 
 ![image](https://github.com/amazeedaizee/CustomStreamMaker/assets/131136866/cce4f2d1-9442-4b48-9fbd-f4b02a729170)
 
@@ -72,7 +72,7 @@ Using Groups is useful as they will bundle as separate Addressable Bundles when 
 
 ### Building Addressables
 
-You can build Addressables by clicking on Build > New Build > Default Build Script. Your Addressables can be found in the Library Folder of where your project is installed. (<your project> > Library > com.unity.addressables > aa > <OS> > Standalone<OS>). You can always change where your Addressables are built in the Addressable Group's Properties Window.
+You can build Addressables by clicking on Build > New Build > Default Build Script. Your Addressables can be found in the Library Folder of where your project is installed. ((your project) > Library > com.unity.addressables > aa > (OS) > Standalone(OS)). You can always change where your Addressables are built in the Addressable Group's Properties Window.
 
 (Note: Any Sprites that the Animation Clip uses will be automatically included into the same Addressable Group of the Animation Clip when the Addressables are built.)
 

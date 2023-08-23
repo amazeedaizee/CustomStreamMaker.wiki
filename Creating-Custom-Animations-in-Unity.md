@@ -25,7 +25,7 @@ After creating the project, go to the Game Object section on the Menu Strip, and
 
 ![2023-08-22 (5)](https://github.com/amazeedaizee/CustomStreamMaker/assets/131136866/aa9697ea-87b1-41c0-9256-3e0fd2fc31d4)
 
-Next, right-click on the Assets area and click Create > Animation. An animation clip should now be included in your Assets.
+Next, right-click on the Assets area and click Create > Animation. An animation clip should now be included in your Assets. Turn on "Loop Time" if your animation is meant to be looped over and over.
 
 ![2023-08-22 (6)](https://github.com/amazeedaizee/CustomStreamMaker/assets/131136866/67695418-9321-4021-bbcb-72800659c360)
 

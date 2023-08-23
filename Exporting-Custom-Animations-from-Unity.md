@@ -78,7 +78,7 @@ You can build Addressables by clicking on Build > New Build > Default Build Scri
 
 #### Important 
 
-Building Addressables that include the hash name in addition to the filename can be a problem later on when using them with the program. These bundles will constantly be out of sync with the program since their name constantly changes due to its hash. To fix this, go to the "Default Local Group" template in the *AssetGroups* folder, or click on "Default Local Group" in the Addressables window, and change "Bundle Naming Mode" to `FileName` in its Properties. Do the same thing with the "Packed Assets" template in the _AssetGroupsTemplate_ folder, if you're planning on creating more than one group.
+**Building Addressables that include the hash name in addition to the filename can be a problem later on when using them with the program. These bundles will constantly be out of sync with the program since their name constantly changes due to its hash.** To fix this, go to the "Default Local Group" template in the *AssetGroups* folder, or click on "Default Local Group" in the Addressables window, and change "Bundle Naming Mode" to `FileName` in its Properties. Do the same thing with the "Packed Assets" template in the _AssetGroupsTemplate_ folder, if you're planning on creating more than one group.
 
 ![image](https://github.com/amazeedaizee/CustomStreamMaker/assets/131136866/fda06802-a5c2-419f-bf79-3ec90d6a0a32)
 

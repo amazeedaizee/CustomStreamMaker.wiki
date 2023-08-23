@@ -84,6 +84,6 @@ You can build Addressables by clicking on Build > New Build > Default Build Scri
 
 ## Conclusion
 
-If you made it this far, your exported Bundles can now be used with the program! Maybe you also learned a bit of extra Unity too, if you're not that familiar with the program. (I know when I started out I really didn't know what to do. Hopefully, reader, if you don't know that much about Unity, I hope this helped out a bit.)
+If you made it this far, your exported Bundles can now be used with the program! Maybe you also learned a bit of extra Unity too, if you're not that familiar with Unity. (I know when I started out I really didn't know what to do. Hopefully, reader, if you don't know that much about Unity, I hope this helped out a bit.)
 
 If you want to go back to the section before this, click [here](https://github.com/amazeedaizee/CustomStreamMaker/wiki/Creating-Custom-Animations-in-Unity).
